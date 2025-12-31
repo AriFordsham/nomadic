@@ -4,7 +4,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: docker://migamake/stack-build-image:17.0
+      - uses: docker://migamake/stack-build-image:18.23
       - uses: actions/checkout@v5
       - uses: actions/cache@v4
         with:
